@@ -1,0 +1,6 @@
+{
+  "name": "WhatsApp 0.2 Indian",
+  "description": "Bilingual Hindi and English real-time messaging app with personal and group chats, status stories, voice messages, calls, and privacy controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
